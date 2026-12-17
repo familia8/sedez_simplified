@@ -1,0 +1,1 @@
+# sedez_simplified
